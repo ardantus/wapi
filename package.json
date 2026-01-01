@@ -21,7 +21,7 @@
     "dotenv": "^16.3.1",
     "express-session": "^1.17.3",
     "ioredis": "^5.3.2",
-    "connect-redis": "^7.1.0",
+    "connect-redis": "^9.0.0",
     "swagger-ui-express": "^5.0.0",
     "swagger-jsdoc": "^6.2.8"
   }
